@@ -1,0 +1,1239 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THE BLUEPRINT — Science Project 1.3 | แผนงานวิทยาศาสตร์ 1.3 (Fillable Form)</title>
+<style>
+/* =================================================================
+   THE BLUEPRINT — Grade 8 Bilingual Fillable Science Project Form
+   Times New Roman throughout.
+   Color palette (kept from original PDF + image):
+     · dark navy header  #1A365D  (from image)
+     · primary blue btn  #2563EB  (from image)
+     · yellow accent     #FCD34D  (from image)
+     · page border       #A8D5F0  (soft sky blue, original PDF)
+     · title navy        #1E3A8A  (original PDF)
+     · pink banner       #FF6FA5  (original PDF)
+     · section pink      #FFD6E0
+     · section blue      #D6EAF8
+     · section green     #C8F0C8
+     · section purple    #E6D5F7
+     · reflection yellow #FFF4B8
+   ================================================================= */
+
+:root{
+  --navy-header:#1A365D;
+  --blue-btn:#2563EB;
+  --blue-btn-hover:#1D4ED8;
+  --yellow-accent:#FCD34D;
+  --border-blue:#A8D5F0;
+  --title-navy:#1E3A8A;
+  --pink-banner:#FF6FA5;
+  --pink-soft:#FFD6E0;
+  --blue-soft:#D6EAF8;
+  --green-soft:#C8F0C8;
+  --purple-soft:#E6D5F7;
+  --yellow-soft:#FFF4B8;
+  --line-gray:#9aa6b2;
+  --ink:#1a1a1a;
+  --muted:#5b6770;
+  --input-bg:#FAFCFF;
+  --input-border:#C9D6E2;
+  --input-focus:#2563EB;
+}
+
+*{ box-sizing:border-box; }
+
+html,body{
+  margin:0; padding:0;
+  background:#f3f6fa;
+  font-family:"Times New Roman","TNR","Times",serif;
+  color:var(--ink);
+  line-height:1.5;
+  font-size:11pt;
+}
+
+/* ============ TOP NAVY HEADER (from image) ============ */
+.top-bar{
+  background:var(--navy-header);
+  color:#fff;
+  padding:10px 24px;
+  display:flex; align-items:center; justify-content:space-between;
+  position:sticky; top:0; z-index:50;
+  box-shadow:0 2px 8px rgba(0,0,0,.18);
+}
+.top-bar .brand{ display:flex; align-items:center; gap:12px; }
+.top-bar .crest{
+  width:40px;height:40px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%, #7a5cff 0%, #43269b 70%);
+  display:flex;align-items:center;justify-content:center;
+  font-weight:bold; font-size:13pt; color:#fff;
+  border:2px solid var(--yellow-accent);
+}
+.top-bar .brand-text{ line-height:1.2; }
+.top-bar .brand-text .en{ font-size:11pt; letter-spacing:1px; color:#fff; font-weight:bold; }
+.top-bar .brand-text .th{ font-size:10pt; color:#cfd8e6; }
+.top-bar .actions{ display:flex; gap:8px; align-items:center; }
+
+.btn{
+  font-family:"Times New Roman",serif;
+  font-size:11pt;
+  border:none; border-radius:6px;
+  padding:8px 18px;
+  cursor:pointer;
+  font-weight:bold;
+  letter-spacing:.5px;
+  transition:all .15s ease;
+  display:inline-flex; align-items:center; gap:6px;
+}
+.btn-primary{
+  background:var(--blue-btn); color:#fff;
+  box-shadow:0 2px 4px rgba(37,99,235,.35);
+}
+.btn-primary:hover{ background:var(--blue-btn-hover); transform:translateY(-1px); }
+.btn-yellow{
+  background:var(--yellow-accent); color:#1A365D;
+  box-shadow:0 2px 4px rgba(252,211,77,.4);
+}
+.btn-yellow:hover{ background:#FBBF24; transform:translateY(-1px); }
+.btn-ghost{
+  background:transparent; color:#fff;
+  border:1.5px solid rgba(255,255,255,.4);
+}
+.btn-ghost:hover{ background:rgba(255,255,255,.1); }
+
+/* ============ TITLE BLOCK ============ */
+.title-block{
+  text-align:center;
+  margin:14px 0 18px;
+  position:relative;
+  padding:0 12px;
+}
+.title-block .blueprint{
+  font-size:34pt;
+  font-weight:bold;
+  color:var(--title-navy);
+  letter-spacing:2px;
+  line-height:1;
+}
+.title-block .bulb{ font-size:16pt; color:#FFB300; }
+.banner{
+  display:inline-block;
+  background:var(--pink-banner);
+  color:#fff;
+  padding:5px 24px;
+  border-radius:999px;
+  font-size:13pt; font-weight:bold;
+  letter-spacing:.5px;
+  margin-top:6px;
+  box-shadow:0 2px 6px rgba(255,111,165,.4);
+}
+.meta-row{
+  display:flex; justify-content:center; align-items:center;
+  gap:14px; flex-wrap:wrap;
+  margin-top:10px; font-size:11pt;
+}
+.meta-row .item{ color:#333; }
+.meta-row .item b{ color:var(--title-navy); }
+.pill-btn{
+  background:var(--navy-header);
+  color:#fff;
+  border-radius:6px;
+  padding:4px 14px;
+  font-size:10.5pt; font-weight:bold;
+}
+
+/* ============ FORM PAGE WRAPPER ============ */
+.page{
+  width:210mm;
+  max-width:100%;
+  margin:18px auto;
+  background:#fff;
+  border:3px solid var(--border-blue);
+  border-radius:18px;
+  padding:14mm 14mm 14mm 14mm;
+  box-shadow:0 6px 24px rgba(30,58,138,.08);
+  position:relative;
+}
+
+/* ============ SECTIONS ============ */
+.section{
+  border:1.5px solid var(--border-blue);
+  border-radius:12px;
+  overflow:hidden;
+  margin-bottom:14px;
+  background:#fff;
+}
+.section-head{
+  display:flex; align-items:center; gap:10px;
+  padding:9px 14px;
+  font-size:13pt;
+  font-weight:bold;
+  color:var(--navy-header);
+}
+.section-head .num{
+  width:26px;height:26px;border-radius:50%;
+  background:#fff;color:var(--navy-header);
+  display:flex;align-items:center;justify-content:center;
+  font-weight:bold; font-size:12pt;
+  border:1.5px solid var(--navy-header);
+}
+.section-head .bi{ margin-left:auto; font-size:14pt; }
+.head-pink   { background:var(--pink-soft); }
+.head-blue   { background:var(--blue-soft); }
+.head-green  { background:var(--green-soft); }
+.head-purple { background:var(--purple-soft); }
+.head-yellow { background:var(--yellow-soft); }
+.head-navy   { background:var(--navy-header); color:#fff; }
+.head-navy .num{ color:#fff; border-color:#fff; }
+
+.section-body{ padding:14px; }
+
+/* ============ FORM INPUTS ============ */
+.field{ margin-bottom:10px; }
+.field-label{
+  display:block;
+  font-size:11pt;
+  margin-bottom:4px;
+  color:#222;
+}
+.field-label .th{ font-weight:bold; }
+.field-label .en{ color:var(--muted); font-style:italic; margin-left:6px; font-size:10pt; }
+
+input[type="text"],
+input[type="date"],
+textarea,
+select{
+  width:100%;
+  font-family:"Times New Roman",serif;
+  font-size:11pt;
+  padding:7px 10px;
+  border:1.5px solid var(--input-border);
+  border-radius:6px;
+  background:var(--input-bg);
+  color:var(--ink);
+  transition:border-color .15s, box-shadow .15s;
+}
+input[type="text"]:focus,
+input[type="date"]:focus,
+textarea:focus,
+select:focus{
+  outline:none;
+  border-color:var(--input-focus);
+  box-shadow:0 0 0 3px rgba(37,99,235,.15);
+  background:#fff;
+}
+textarea{ resize:vertical; min-height:60px; }
+
+/* ============ TWO-COL / THREE-COL ============ */
+.two-col{ display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.three-col{ display:grid; grid-template-columns:1fr 1fr 1fr; gap:14px; }
+
+/* ============ MEMBER GRID (5 students) ============ */
+.members-grid{
+  display:grid;
+  grid-template-columns:repeat(5, 1fr);
+  gap:10px;
+  margin:8px 0 6px;
+}
+.member-card{
+  border:1.5px solid var(--border-blue);
+  border-radius:10px;
+  padding:14px 8px 10px;
+  background:#FAFCFF;
+  text-align:center;
+  position:relative;
+}
+.member-card .ord{
+  position:absolute; top:-10px; left:50%; transform:translateX(-50%);
+  background:var(--pink-banner); color:#fff;
+  width:22px; height:22px; border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  font-size:10pt; font-weight:bold;
+}
+.member-card .avatar{
+  width:38px;height:38px;border-radius:50%;
+  background:var(--blue-soft);
+  margin:0 auto 6px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:18pt; color:var(--navy-header);
+  border:1.5px dashed var(--navy-header);
+}
+.member-card .role{
+  font-size:9pt; color:var(--muted); font-style:italic; margin-bottom:6px;
+}
+.member-card input{
+  font-size:10pt;
+  padding:5px 6px;
+  margin-bottom:4px;
+  text-align:center;
+}
+
+/* ============ CHOICES (radio / checkbox) ============ */
+.choice-row{
+  display:flex; flex-wrap:wrap; gap:8px 14px;
+  margin:6px 0 4px;
+  font-size:11pt;
+}
+.choice{
+  display:inline-flex; align-items:center; gap:6px;
+  border:1.2px solid var(--border-blue);
+  background:#FAFCFF;
+  padding:5px 10px; border-radius:8px;
+  cursor:pointer;
+  transition:all .15s;
+}
+.choice:hover{ background:#EEF5FF; border-color:var(--blue-btn); }
+.choice input{ accent-color:var(--blue-btn); width:14px; height:14px; cursor:pointer; }
+.choice .th{ font-weight:bold; }
+.choice .en{ color:var(--muted); font-style:italic; font-size:10pt; }
+
+/* ============ TITLE INPUT WITH FLAG ============ */
+.title-input-wrap{
+  display:flex; align-items:center; gap:8px;
+  border:1.5px solid var(--input-border);
+  border-radius:8px;
+  padding:6px 10px;
+  background:var(--input-bg);
+  margin:4px 0 8px;
+}
+.title-input-wrap:focus-within{
+  border-color:var(--input-focus);
+  box-shadow:0 0 0 3px rgba(37,99,235,.15);
+  background:#fff;
+}
+.flag{
+  width:22px;height:16px;border-radius:2px;
+  display:inline-block; flex-shrink:0;
+  border:1px solid #ccc;
+}
+.flag-th{ background:linear-gradient(to bottom, #ED1C24 0 30%, #fff 30% 70%, #241D4F 70%); }
+.flag-en{ background:linear-gradient(to bottom, #012169 0 33%, #fff 33% 66%, #C8102E 66%); }
+.title-input-wrap input{
+  border:none; background:transparent; padding:4px 0;
+  font-family:"Times New Roman",serif; font-size:11pt;
+  flex:1; outline:none;
+}
+
+/* ============ NUMBERED INPUT ROWS ============ */
+.num-list{ margin:6px 0; }
+.num-list .row{
+  display:flex; align-items:center; gap:8px; margin-bottom:6px;
+}
+.num-list .row .n{
+  width:22px; height:22px; border-radius:50%;
+  background:var(--navy-header); color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-size:10pt; font-weight:bold; flex-shrink:0;
+}
+.num-list .row input{
+  flex:1;
+  border:none;
+  border-bottom:1.5px dotted var(--line-gray);
+  border-radius:0;
+  background:transparent;
+  padding:4px 4px;
+  font-size:11pt;
+}
+.num-list .row input:focus{
+  border-bottom-color:var(--input-focus);
+  background:#F5F9FF;
+  box-shadow:none;
+}
+
+/* ============ SHARED FINAL RESULT (3 cards from image) ============ */
+.result-cards{
+  display:grid;
+  grid-template-columns:repeat(3, 1fr);
+  gap:14px;
+  margin-top:10px;
+}
+.result-card{
+  border:2px dashed var(--navy-header);
+  border-radius:12px;
+  background:#fff;
+  padding:14px 12px;
+  text-align:center;
+  position:relative;
+  min-height:140px;
+}
+.result-card .yellow-dot{
+  position:absolute; top:-12px; left:50%; transform:translateX(-50%);
+  width:32px; height:32px; border-radius:50%;
+  background:var(--yellow-accent);
+  display:flex; align-items:center; justify-content:center;
+  font-size:14pt; color:#1A365D; font-weight:bold;
+  box-shadow:0 2px 6px rgba(252,211,77,.5);
+}
+.result-card .rc-label{
+  font-size:11pt; font-weight:bold; color:var(--navy-header);
+  margin-top:14px; margin-bottom:4px;
+}
+.result-card .rc-en{ font-size:9.5pt; color:var(--muted); font-style:italic; margin-bottom:8px; }
+.result-card textarea{
+  width:100%; min-height:60px; font-size:10pt; padding:6px;
+}
+
+/* ============ REFLECTION ============ */
+.reflection-body{ background:#FFFDF3; padding:14px; }
+.reflection-quote{
+  font-style:italic; color:var(--navy-header);
+  font-size:12pt; margin-bottom:8px;
+}
+.reflection-quote .en{ font-size:10.5pt; color:#7a6015; font-style:normal; display:block; margin-top:2px; }
+
+/* ============ SIGNATURE ROW ============ */
+.signature-row{
+  display:grid; grid-template-columns:1fr 1fr; gap:18px;
+  margin-top:14px;
+}
+.sig-box .sig-line{
+  border-bottom:1.5px solid #333;
+  height:34px; margin-top:18px;
+}
+.sig-box .sig-label{
+  font-size:10.5pt; text-align:center; margin-top:4px;
+}
+.sig-box .sig-label .th{ font-weight:bold; }
+.sig-box .sig-label .en{ color:var(--muted); font-style:italic; margin-left:4px; }
+
+/* ============ PAGE FOOTER ============ */
+.page-footer{
+  display:flex; justify-content:space-between; align-items:center;
+  margin-top:10px; padding-top:8px;
+  border-top:1.5px dashed var(--border-blue);
+  font-size:10pt; color:var(--muted);
+}
+.page-num{
+  background:var(--navy-header); color:#fff;
+  padding:3px 12px; border-radius:6px; font-weight:bold;
+}
+
+/* ============ TOAST ============ */
+.toast{
+  position:fixed; bottom:24px; left:50%; transform:translateX(-50%) translateY(100px);
+  background:var(--navy-header); color:#fff;
+  padding:14px 24px; border-radius:8px;
+  font-size:12pt; font-weight:bold;
+  box-shadow:0 6px 20px rgba(0,0,0,.25);
+  z-index:100; opacity:0; transition:all .3s ease;
+  display:flex; align-items:center; gap:10px;
+  max-width:90vw;
+}
+.toast.show{ opacity:1; transform:translateX(-50%) translateY(0); }
+.toast.success{ background:#15803d; }
+.toast.error{ background:#b91c1c; }
+.toast.info{ background:var(--navy-header); }
+
+/* ============ PROGRESS BAR (saved indicator) ============ */
+.save-indicator{
+  position:fixed; bottom:14px; right:14px;
+  background:rgba(26,54,93,.92); color:#fff;
+  padding:6px 12px; border-radius:6px;
+  font-size:9.5pt;
+  opacity:0; transition:opacity .3s;
+  z-index:80;
+  display:flex; align-items:center; gap:6px;
+}
+.save-indicator.show{ opacity:1; }
+
+/* ============ RESPONSIVE ============ */
+@media (max-width:900px){
+  .two-col, .three-col{ grid-template-columns:1fr; }
+  .members-grid{ grid-template-columns:repeat(2, 1fr); }
+  .result-cards{ grid-template-columns:1fr; }
+  .top-bar{ flex-direction:column; gap:8px; padding:10px 14px; }
+  .top-bar .actions{ flex-wrap:wrap; justify-content:center; }
+  .page{ padding:18px 14px; }
+  .signature-row{ grid-template-columns:1fr; }
+}
+
+@media print{
+  body{ background:#fff; }
+  .top-bar, .toast, .save-indicator, .no-print{ display:none !important; }
+  .page{ box-shadow:none; border:2px solid var(--border-blue); page-break-after:always; margin:0; }
+  @page{ size:A4; margin:8mm; }
+  input, textarea, select{ border:1px solid #999 !important; background:#fff !important; }
+}
+</style>
+</head>
+<body>
+
+<!-- ============ TOP NAVY HEADER (sticky, from image) ============ -->
+<div class="top-bar">
+  <div class="brand">
+    <div class="crest">CWS</div>
+    <div class="brand-text">
+      <div class="en">WORLD-CLASS STANDARD SCHOOL</div>
+      <div class="th">โรงเรียนชาละมวลวิทยานุสรณ์ · CHALERMKWANSATREE SCHOOL</div>
+    </div>
+  </div>
+  <div class="actions">
+    <button class="btn btn-ghost" onclick="saveForm(true)" title="Save progress to this browser">💾 บันทึก / Save</button>
+    <button class="btn btn-yellow" onclick="downloadWord()" title="Download as Word document">⬇️ DOWNLOAD REPORT (.doc)</button>
+    <button class="btn btn-primary" onclick="submitForm()" title="Submit the form">✓ SUBMIT</button>
+  </div>
+</div>
+
+<!-- ============ PAGE 1 ============ -->
+<div class="page">
+
+  <!-- Title -->
+  <div class="title-block">
+    <div class="blueprint"><span class="bulb">💡</span> THE BLUEPRINT</div>
+    <div class="banner">SCIENCE PROJECT 1.3 · แผนงานวิทยาศาสตร์ 1.3</div>
+    <div class="meta-row">
+      <span class="item"><b>หน่วยการเรียนรู้ 1:</b> Learning Unit 1 — Group-based Science Projects · โครงงานวิทยาศาสตร์กลุ่ม</span>
+      <span class="item"><b>รหัส:</b> IS1 (I20201)</span>
+      <span class="pill-btn">ระดับชั้น ม.2 / Grade 8</span>
+    </div>
+  </div>
+
+  <form id="blueprintForm" autocomplete="on">
+
+  <!-- ===== Section 1: Group Information ===== -->
+  <div class="section">
+    <div class="section-head head-pink">
+      <span class="num">1</span>
+      <span>ข้อมูลกลุ่ม <span style="font-style:italic;color:#7a3a55;font-size:11pt;">— Group Information</span></span>
+      <span class="bi">👥</span>
+    </div>
+    <div class="section-body">
+      <div class="two-col" style="margin-bottom:10px;">
+        <div class="field">
+          <label class="field-label"><span class="th">ชื่อกลุ่ม</span><span class="en">Group Name</span></label>
+          <input type="text" name="groupName" placeholder="ระบุชื่อกลุ่ม / Enter group name">
+        </div>
+        <div class="field">
+          <label class="field-label"><span class="th">คติประจำใจของกลุ่ม</span><span class="en">Group Motto</span></label>
+          <input type="text" name="groupMotto" placeholder="คติประจำใจ / Group motto">
+        </div>
+      </div>
+
+      <label class="field-label" style="margin-top:6px;">
+        <span class="th">ชื่อสมาชิกในกลุ่ม (5 คน)</span>
+        <span class="en">Group Members (5 students)</span>
+      </label>
+
+      <!-- 5 student cards (fillable) -->
+      <div class="members-grid">
+        <div class="member-card">
+          <div class="ord">1</div>
+          <div class="avatar">👤</div>
+          <div class="role">Leader · หัวหน้ากลุ่ม</div>
+          <input type="text" name="m1_name" placeholder="ชื่อ-นามสกุล / Full name">
+          <input type="text" name="m1_nick" placeholder="ชื่อเล่น / Nickname">
+        </div>
+        <div class="member-card">
+          <div class="ord">2</div>
+          <div class="avatar">👤</div>
+          <div class="role">Member · สมาชิก</div>
+          <input type="text" name="m2_name" placeholder="ชื่อ-นามสกุล / Full name">
+          <input type="text" name="m2_nick" placeholder="ชื่อเล่น / Nickname">
+        </div>
+        <div class="member-card">
+          <div class="ord">3</div>
+          <div class="avatar">👤</div>
+          <div class="role">Member · สมาชิก</div>
+          <input type="text" name="m3_name" placeholder="ชื่อ-นามสกุล / Full name">
+          <input type="text" name="m3_nick" placeholder="ชื่อเล่น / Nickname">
+        </div>
+        <div class="member-card">
+          <div class="ord">4</div>
+          <div class="avatar">👤</div>
+          <div class="role">Member · สมาชิก</div>
+          <input type="text" name="m4_name" placeholder="ชื่อ-นามสกุล / Full name">
+          <input type="text" name="m4_nick" placeholder="ชื่อเล่น / Nickname">
+        </div>
+        <div class="member-card">
+          <div class="ord">5</div>
+          <div class="avatar">👤</div>
+          <div class="role">Member · สมาชิก</div>
+          <input type="text" name="m5_name" placeholder="ชื่อ-นามสกุล / Full name">
+          <input type="text" name="m5_nick" placeholder="ชื่อเล่น / Nickname">
+        </div>
+      </div>
+
+      <div class="two-col" style="margin-top:12px;">
+        <div class="field">
+          <label class="field-label"><span class="th">ห้องเรียน</span><span class="en">Class</span></label>
+          <input type="text" name="classRoom" placeholder="เช่น ม.2/1">
+        </div>
+        <div class="field">
+          <label class="field-label"><span class="th">วันที่เริ่มต้นโครงงาน</span><span class="en">Project Start Date</span></label>
+          <input type="date" name="startDate">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Section 2: Science Project Title ===== -->
+  <div class="section">
+    <div class="section-head head-blue">
+      <span class="num">2</span>
+      <span>รายชื่อโครงงานวิทยาศาสตร์ <span style="font-style:italic;color:#2c5b86;font-size:11pt;">— Science Project Title</span></span>
+      <span class="bi">⭐</span>
+    </div>
+    <div class="section-body">
+      <div class="field">
+        <label class="field-label"><span class="th">รายชื่อโครงงาน (ภาษาไทย)</span><span class="en">Project Title (Thai)</span></label>
+        <div class="title-input-wrap">
+          <span class="flag flag-th"></span>
+          <input type="text" name="titleTh" placeholder="ระบุชื่อโครงงานภาษาไทย">
+        </div>
+      </div>
+      <div class="field">
+        <label class="field-label"><span class="th">รายชื่อโครงงาน (ภาษาอังกฤษ)</span><span class="en">Project Title (English)</span></label>
+        <div class="title-input-wrap">
+          <span class="flag flag-en"></span>
+          <input type="text" name="titleEn" placeholder="Enter project title in English">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Section 3: Learning Objectives ===== -->
+  <div class="section">
+    <div class="section-head head-green">
+      <span class="num">3</span>
+      <span>เป้าหมายการเรียนรู้โครงงาน <span style="font-style:italic;color:#2f6b2f;font-size:11pt;">— Project Learning Objectives</span></span>
+      <span class="bi">🎯</span>
+    </div>
+    <div class="section-body">
+      <label class="field-label">
+        <span class="th">ประเภทของโครงงานวิทยาศาสตร์</span>
+        <span class="en">Type of Science Project (choose one · เลือก ✓ เพียงหนึ่งข้อ)</span>
+      </label>
+      <div class="choice-row">
+        <label class="choice"><input type="radio" name="projectType" value="experiment"><span class="th">ทดลอง</span><span class="en">Experiment</span></label>
+        <label class="choice"><input type="radio" name="projectType" value="research"><span class="th">สำรวจ/สืบค้น</span><span class="en">Research / Survey</span></label>
+        <label class="choice"><input type="radio" name="projectType" value="innovation"><span class="th">สิ่งประดิษฐ์</span><span class="en">Innovation</span></label>
+        <label class="choice"><input type="radio" name="projectType" value="model"><span class="th">แบบจำลอง</span><span class="en">Model</span></label>
+        <label class="choice"><input type="radio" name="projectType" value="other"><span class="th">อื่น ๆ</span><span class="en">Other</span></label>
+      </div>
+
+      <div class="field" style="margin-top:12px;">
+        <label class="field-label">
+          <span class="th">ระบุเป้าหมายหลักของโครงงาน (เขียน 1–2 ประโยค)</span>
+          <span class="en">Main Objective of the Project (1–2 sentences)</span>
+        </label>
+        <textarea name="mainObjective" placeholder="ระบุเป้าหมายหลักของโครงงาน / State the main objective..."></textarea>
+      </div>
+
+      <label class="field-label" style="margin-top:8px;">
+        <span class="th">สาขาวิทยาศาสตร์ที่เกี่ยวข้อง</span>
+        <span class="en">Related Science Discipline</span>
+      </label>
+      <div class="choice-row">
+        <label class="choice"><input type="checkbox" name="discipline" value="biology"><span class="th">ชีววิทยา</span><span class="en">Biology</span></label>
+        <label class="choice"><input type="checkbox" name="discipline" value="chemistry"><span class="th">เคมี</span><span class="en">Chemistry</span></label>
+        <label class="choice"><input type="checkbox" name="discipline" value="physics"><span class="th">ฟิสิกส์</span><span class="en">Physics</span></label>
+        <label class="choice"><input type="checkbox" name="discipline" value="earth"><span class="th">โลกและอวกาศ</span><span class="en">Earth &amp; Space</span></label>
+        <label class="choice"><input type="checkbox" name="discipline" value="environment"><span class="th">สิ่งแวดล้อม</span><span class="en">Environment</span></label>
+        <label class="choice"><input type="checkbox" name="discipline" value="technology"><span class="th">เทคโนโลยี</span><span class="en">Technology</span></label>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Shared Final Result (3 cards from image) ===== -->
+  <div class="section">
+    <div class="section-head head-navy">
+      <span class="num">★</span>
+      <span>ผลงานสุดท้ายที่กลุ่มจะนำเสนอ <span style="font-style:italic;color:#FCD34D;font-size:11pt;">— The Shared Final Result</span></span>
+      <span class="bi">🏁</span>
+    </div>
+    <div class="section-body">
+      <div class="result-cards">
+        <div class="result-card">
+          <div class="yellow-dot">📄</div>
+          <div class="rc-label">รายงาน</div>
+          <div class="rc-en">Written Report</div>
+          <textarea name="result_report" placeholder="อธิบายรายงาน / Describe the report..."></textarea>
+        </div>
+        <div class="result-card">
+          <div class="yellow-dot">🎨</div>
+          <div class="rc-label">นำเสนอ / แผ่นภาพ</div>
+          <div class="rc-en">Presentation / Poster</div>
+          <textarea name="result_present" placeholder="อธิบายการนำเสนอ / Describe the presentation..."></textarea>
+        </div>
+        <div class="result-card">
+          <div class="yellow-dot">⚙️</div>
+          <div class="rc-label">ชิ้นงาน / ต้นแบบ</div>
+          <div class="rc-en">Prototype / Model</div>
+          <textarea name="result_prototype" placeholder="อธิบายชิ้นงาน / Describe the prototype..."></textarea>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="page-footer">
+    <span>THE BLUEPRINT · Science Project 1.3 · Grade 8 / ม.2 · หน้า 1</span>
+    <span class="page-num">หน้า 1 / Page 1</span>
+  </div>
+
+</div><!-- /page 1 -->
+
+
+<!-- ============ PAGE 2 ============ -->
+<div class="page">
+
+  <!-- Mini header -->
+  <div style="display:flex; justify-content:space-between; align-items:center; padding-bottom:8px; margin-bottom:12px; border-bottom:2px solid var(--border-blue);">
+    <div>
+      <div style="color:var(--title-navy); font-weight:bold; font-size:12pt;">THE BLUEPRINT · Science Project 1.3</div>
+      <div style="color:#555; font-size:10.5pt;">แผนงานวิทยาศาสตร์ 1.3 — โรงเรียนชาละมวลวิทยานุสรณ์</div>
+    </div>
+    <div class="pill-btn">ระดับชั้น ม.2 / Grade 8</div>
+  </div>
+
+  <!-- ===== Section 4: Science Interests & Activities ===== -->
+  <div class="section">
+    <div class="section-head head-purple">
+      <span class="num">4</span>
+      <span>กิจกรรมและความสนใจทางวิทยาศาสตร์ <span style="font-style:italic;color:#5b3b8c;font-size:11pt;">— Science Interests &amp; Activities</span></span>
+      <span class="bi">🔬</span>
+    </div>
+    <div class="section-body">
+      <div class="two-col">
+        <div>
+          <label class="field-label"><span class="th">กิจกรรมทางวิทยาศาสตร์ที่ชอบทำมากที่สุด</span><span class="en">Science Activities We Enjoy Most</span></label>
+          <div class="num-list">
+            <div class="row"><span class="n">1</span><input type="text" name="favActivity_1"></div>
+            <div class="row"><span class="n">2</span><input type="text" name="favActivity_2"></div>
+            <div class="row"><span class="n">3</span><input type="text" name="favActivity_3"></div>
+            <div class="row"><span class="n">4</span><input type="text" name="favActivity_4"></div>
+            <div class="row"><span class="n">5</span><input type="text" name="favActivity_5"></div>
+          </div>
+          <div class="field" style="margin-top:6px;">
+            <label class="field-label"><span class="th">กิจกรรมที่ต้องการลด</span><span class="en">Activities to Reduce</span></label>
+            <input type="text" name="reduceActivity" placeholder="ระบุ / Specify">
+          </div>
+        </div>
+
+        <div>
+          <label class="field-label"><span class="th">สถานที่ที่กลุ่มอยากไปศึกษาดูงาน</span><span class="en">Places We Want to Visit for Field Study</span></label>
+          <div class="num-list">
+            <div class="row"><span class="n">1</span><input type="text" name="place_1"></div>
+            <div class="row"><span class="n">2</span><input type="text" name="place_2"></div>
+            <div class="row"><span class="n">3</span><input type="text" name="place_3"></div>
+            <div class="row"><span class="n">4</span><input type="text" name="place_4"></div>
+            <div class="row"><span class="n">5</span><input type="text" name="place_5"></div>
+          </div>
+          <div class="field" style="margin-top:6px;">
+            <label class="field-label"><span class="th">เหตุผลที่เลือกสถานที่</span><span class="en">Reason for the Choice</span></label>
+            <input type="text" name="placeReason" placeholder="ระบุเหตุผล / Reason">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Section 5: Learning & Science Communication ===== -->
+  <div class="section">
+    <div class="section-head head-blue">
+      <span class="num">5</span>
+      <span>การเรียนรู้และการสื่อสารทางวิทยาศาสตร์ <span style="font-style:italic;color:#2c5b86;font-size:11pt;">— Learning &amp; Science Communication</span></span>
+      <span class="bi">📡</span>
+    </div>
+    <div class="section-body">
+      <div class="two-col">
+        <div>
+          <label class="field-label"><span class="th">5.1 สิ่งที่กลุ่มคาดว่าจะเรียนรู้จากโครงงาน</span><span class="en">What We Expect to Learn</span></label>
+          <div class="num-list">
+            <div class="row"><span class="n">1</span><input type="text" name="expect_1"></div>
+            <div class="row"><span class="n">2</span><input type="text" name="expect_2"></div>
+            <div class="row"><span class="n">3</span><input type="text" name="expect_3"></div>
+            <div class="row"><span class="n">4</span><input type="text" name="expect_4"></div>
+            <div class="row"><span class="n">5</span><input type="text" name="expect_5"></div>
+          </div>
+        </div>
+        <div>
+          <label class="field-label"><span class="th">5.2 สิ่งที่กลุ่มจะสร้างขึ้น (ผลงาน/ชิ้นงาน)</span><span class="en">What We Will Create (Output / Product)</span></label>
+          <div class="num-list">
+            <div class="row"><span class="n">1</span><input type="text" name="create_1"></div>
+            <div class="row"><span class="n">2</span><input type="text" name="create_2"></div>
+            <div class="row"><span class="n">3</span><input type="text" name="create_3"></div>
+            <div class="row"><span class="n">4</span><input type="text" name="create_4"></div>
+            <div class="row"><span class="n">5</span><input type="text" name="create_5"></div>
+          </div>
+        </div>
+      </div>
+
+      <label class="field-label" style="margin-top:12px;">
+        <span class="th">5.3 เครื่องมือที่กลุ่มจะใช้ในการสื่อสารและเก็บข้อมูล</span>
+        <span class="en">Tools We Will Use for Communication &amp; Data Collection (choose more than one · เลือกได้มากกว่า 1 ข้อ)</span>
+      </label>
+      <div class="choice-row">
+        <label class="choice"><input type="checkbox" name="tool" value="lab"><span class="th">อุปกรณ์ปฏิบัติการณ์ในห้องแล็บ</span><span class="en">Lab Equipment</span></label>
+        <label class="choice"><input type="checkbox" name="tool" value="apps"><span class="th">แอปพลิเคชันบนมือถือ</span><span class="en">Mobile Apps</span></label>
+        <label class="choice"><input type="checkbox" name="tool" value="forms"><span class="th">Google Forms / แบบสอบถาม</span><span class="en">Google Forms</span></label>
+        <label class="choice"><input type="checkbox" name="tool" value="library"><span class="th">ห้องสมุด / เว็บไซต์</span><span class="en">Library / Website</span></label>
+        <label class="choice"><input type="checkbox" name="tool" value="social"><span class="th">สื่อสังคมออนไลน์</span><span class="en">Social Media</span></label>
+        <label class="choice"><input type="checkbox" name="tool" value="video"><span class="th">วิดีโอ / การนำเสนอ</span><span class="en">Video / Presentation</span></label>
+        <label class="choice"><input type="checkbox" name="tool" value="other"><span class="th">อื่น ๆ</span><span class="en">Other</span></label>
+      </div>
+      <input type="text" name="toolOther" placeholder="ระบุเครื่องมืออื่น ๆ / Specify other tools" style="margin-top:6px;">
+    </div>
+  </div>
+
+  <!-- ===== Section 6: Group Action Plan ===== -->
+  <div class="section">
+    <div class="section-head head-pink">
+      <span class="num">6</span>
+      <span>แผนการดำเนินงานของกลุ่ม <span style="font-style:italic;color:#7a3a55;font-size:11pt;">— Group Action Plan</span></span>
+      <span class="bi">📋</span>
+    </div>
+    <div class="section-body">
+      <div class="three-col">
+        <div>
+          <label class="field-label"><span class="th">ที่โรงเรียน</span><span class="en">At School</span></label>
+          <div class="num-list">
+            <div class="row"><span class="n">1</span><input type="text" name="school_1"></div>
+            <div class="row"><span class="n">2</span><input type="text" name="school_2"></div>
+            <div class="row"><span class="n">3</span><input type="text" name="school_3"></div>
+            <div class="row"><span class="n">4</span><input type="text" name="school_4"></div>
+            <div class="row"><span class="n">5</span><input type="text" name="school_5"></div>
+          </div>
+        </div>
+        <div>
+          <label class="field-label"><span class="th">ที่บ้าน</span><span class="en">At Home</span></label>
+          <div class="num-list">
+            <div class="row"><span class="n">1</span><input type="text" name="home_1"></div>
+            <div class="row"><span class="n">2</span><input type="text" name="home_2"></div>
+            <div class="row"><span class="n">3</span><input type="text" name="home_3"></div>
+            <div class="row"><span class="n">4</span><input type="text" name="home_4"></div>
+            <div class="row"><span class="n">5</span><input type="text" name="home_5"></div>
+          </div>
+        </div>
+        <div>
+          <label class="field-label"><span class="th">ที่ชุมชน</span><span class="en">In the Community</span></label>
+          <div class="num-list">
+            <div class="row"><span class="n">1</span><input type="text" name="community_1"></div>
+            <div class="row"><span class="n">2</span><input type="text" name="community_2"></div>
+            <div class="row"><span class="n">3</span><input type="text" name="community_3"></div>
+            <div class="row"><span class="n">4</span><input type="text" name="community_4"></div>
+            <div class="row"><span class="n">5</span><input type="text" name="community_5"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Reflection Corner ===== -->
+  <div class="section">
+    <div class="section-head head-yellow">
+      <span class="num">★</span>
+      <span>มุมสะท้อนความคิด <span style="font-style:italic;color:#8a6b1f;font-size:11pt;">— Reflection Corner</span></span>
+      <span class="bi">💡</span>
+    </div>
+    <div class="section-body reflection-body">
+      <div class="reflection-quote">
+        “สิ่งที่กลุ่มคาดว่าจะเรียนรู้จากโครงงานวิทยาศาสตร์ครั้งนี้ที่ดีที่สุดคือ...”
+        <span class="en">“The best thing we hope to learn from this science project is...”</span>
+      </div>
+      <div class="num-list">
+        <div class="row"><span class="n">1</span><input type="text" name="reflect_1"></div>
+        <div class="row"><span class="n">2</span><input type="text" name="reflect_2"></div>
+        <div class="row"><span class="n">3</span><input type="text" name="reflect_3"></div>
+        <div class="row"><span class="n">4</span><input type="text" name="reflect_4"></div>
+        <div class="row"><span class="n">5</span><input type="text" name="reflect_5"></div>
+      </div>
+
+      <div class="signature-row">
+        <div class="sig-box">
+          <div class="sig-line"></div>
+          <div class="sig-label">
+            <span class="th">ลงชื่อหัวหน้ากลุ่ม</span>
+            <span class="en">Group Leader's Signature</span>
+          </div>
+          <input type="text" name="sigLeader" placeholder="ชื่อ-นามสกุล / Full name" style="margin-top:6px;">
+        </div>
+        <div class="sig-box">
+          <div class="sig-line"></div>
+          <div class="sig-label">
+            <span class="th">ลงชื่อครูที่ปรึกษา</span>
+            <span class="en">Advisor's Signature</span>
+          </div>
+          <input type="text" name="sigAdvisor" placeholder="ชื่อ-นามสกุล / Full name" style="margin-top:6px;">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="page-footer">
+    <span>THE BLUEPRINT · Science Project 1.3 · Grade 8 / ม.2 · หน้า 2</span>
+    <span class="page-num">หน้า 2 / Page 2</span>
+  </div>
+
+  <!-- Bottom action bar (mirrors top buttons for convenience) -->
+  <div style="display:flex; justify-content:center; gap:12px; margin-top:18px;" class="no-print">
+    <button type="button" class="btn btn-ghost" style="background:#fff; color:var(--navy-header); border:1.5px solid var(--navy-header);" onclick="window.print()">🖨️ พิมพ์ / Print</button>
+    <button type="button" class="btn btn-yellow" onclick="downloadWord()">⬇️ DOWNLOAD REPORT (.doc)</button>
+    <button type="button" class="btn btn-primary" onclick="submitForm()">✓ SUBMIT</button>
+  </div>
+
+  </form>
+
+</div><!-- /page 2 -->
+
+
+<!-- ============ TOAST ============ -->
+<div class="toast" id="toast"><span id="toastIcon">✓</span><span id="toastMsg">Saved</span></div>
+<div class="save-indicator" id="saveIndicator">💾 <span id="saveText">บันทึกอัตโนมัติ / Auto-saved</span></div>
+
+
+<script>
+/* ===========================================================
+   FORM UTILITIES
+   - localStorage auto-save
+   - SUBMIT (validates + toast)
+   - DOWNLOAD REPORT (Word .doc generated in browser)
+   =========================================================== */
+
+const STORAGE_KEY = "blueprint_science_1_3_grade8";
+const FORM = document.getElementById("blueprintForm");
+
+/* ---------- Toast ---------- */
+function showToast(msg, type="info", icon="ℹ️"){
+  const t = document.getElementById("toast");
+  document.getElementById("toastIcon").textContent = icon;
+  document.getElementById("toastMsg").textContent = msg;
+  t.className = "toast " + type + " show";
+  setTimeout(()=> t.classList.remove("show"), 3200);
+}
+
+/* ---------- Save / Load ---------- */
+function saveForm(showToastFlag=false){
+  const data = {};
+  Array.from(FORM.elements).forEach(el=>{
+    if(!el.name) return;
+    if(el.type === "checkbox"){
+      data[el.name] = data[el.name] || [];
+      if(el.checked) data[el.name].push(el.value);
+    } else if(el.type === "radio"){
+      if(el.checked) data[el.name] = el.value;
+    } else {
+      data[el.name] = el.value;
+    }
+  });
+  try{
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+    const ind = document.getElementById("saveIndicator");
+    ind.classList.add("show");
+    document.getElementById("saveText").textContent = "💾 บันทึกอัตโนมัติ · " + new Date().toLocaleTimeString("th-TH");
+    setTimeout(()=> ind.classList.remove("show"), 1800);
+    if(showToastFlag) showToast("บันทึกแล้ว / Saved", "success", "💾");
+  }catch(e){
+    if(showToastFlag) showToast("ไม่สามารถบันทึกได้ / Save failed", "error", "⚠️");
+  }
+}
+
+function loadForm(){
+  try{
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if(!raw) return;
+    const data = JSON.parse(raw);
+    Array.from(FORM.elements).forEach(el=>{
+      if(!el.name) return;
+      if(el.type === "checkbox"){
+        const arr = data[el.name] || [];
+        el.checked = arr.includes(el.value);
+      } else if(el.type === "radio"){
+        el.checked = (data[el.name] === el.value);
+      } else {
+        if(data[el.name] !== undefined) el.value = data[el.name];
+      }
+    });
+  }catch(e){}
+}
+
+/* ---------- Debounced auto-save ---------- */
+let saveTimer = null;
+FORM.addEventListener("input", ()=>{
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(saveForm, 800);
+});
+
+/* ---------- Submit ---------- */
+function submitForm(){
+  const required = ["groupName","m1_name","titleTh","mainObjective"];
+  const labels = {
+    groupName:"ชื่อกลุ่ม / Group Name",
+    m1_name:"ชื่อหัวหน้ากลุ่ม / Leader name",
+    titleTh:"ชื่อโครงงานภาษาไทย / Thai title",
+    mainObjective:"เป้าหมายหลัก / Main objective"
+  };
+  const missing = required.filter(n=> !FORM.elements[n] || !FORM.elements[n].value.trim());
+  if(missing.length){
+    showToast("กรุณากรอก: " + missing.map(n=>labels[n]).join(", "), "error", "⚠️");
+    FORM.elements[missing[0]].scrollIntoView({behavior:"smooth", block:"center"});
+    FORM.elements[missing[0]].focus();
+    return;
+  }
+  // No project type selected?
+  if(!document.querySelector('input[name="projectType"]:checked')){
+    showToast("กรุณาเลือกประเภทโครงงาน / Please choose project type", "error", "⚠️");
+    return;
+  }
+  saveForm(false);
+  showToast("ส่งแบบฟอร์มเรียบร้อย! · Form submitted successfully", "success", "✓");
+  // Optionally print the confirmation
+  setTimeout(()=>{
+    if(confirm("ต้องการดาวน์โหลดรายงาน Word หรือไม่? / Download the Word report?")){
+      downloadWord();
+    }
+  }, 600);
+}
+
+/* ---------- Helpers for Word export ---------- */
+function esc(s){
+  return String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+}
+function val(name){
+  const el = FORM.elements[name];
+  return el ? el.value.trim() : "";
+}
+function checkedVals(name){
+  return Array.from(document.querySelectorAll(`input[name="${name}"]:checked`))
+    .map(c => c.parentElement.querySelector(".th")?.textContent || c.value);
+}
+function radioVal(name){
+  const c = document.querySelector(`input[name="${name}"]:checked`);
+  return c ? (c.parentElement.querySelector(".th")?.textContent || c.value) : "";
+}
+function numList(prefix, count=5){
+  let rows = "";
+  for(let i=1; i<=count; i++){
+    const v = val(prefix+"_"+i);
+    if(v) rows += `<tr><td style='width:24px; text-align:center; color:#1A365D; font-weight:bold;'>${i}.</td><td>${esc(v)}</td></tr>`;
+  }
+  if(!rows) rows = `<tr><td colspan='2' style='color:#999; font-style:italic;'>(ยังไม่ได้ระบุ / Not specified)</td></tr>`;
+  return `<table style='width:100%; border-collapse:collapse;'>${rows}</table>`;
+}
+
+/* ---------- DOWNLOAD WORD (.doc) ---------- */
+function downloadWord(){
+  const group   = val("groupName")   || "(ยังไม่ได้ระบุ)";
+  const motto   = val("groupMotto")  || "(ยังไม่ได้ระบุ)";
+  const cls     = val("classRoom")   || "(ยังไม่ได้ระบุ)";
+  const date    = val("startDate")   || "(ยังไม่ได้ระบุ)";
+  const titleTh = val("titleTh")     || "(ยังไม่ได้ระบุ)";
+  const titleEn = val("titleEn")     || "(Not specified)";
+  const obj     = val("mainObjective")|| "(ยังไม่ได้ระบุ)";
+  const ptype   = radioVal("projectType") || "(ยังไม่ได้เลือก)";
+  const disciplines = checkedVals("discipline");
+  const tools   = checkedVals("tool");
+  const toolOth = val("toolOther");
+
+  // Member table
+  let memberRows = "";
+  const roles = ["หัวหน้ากลุ่ม / Leader","สมาชิก / Member","สมาชิก / Member","สมาชิก / Member","สมาชิก / Member"];
+  for(let i=1; i<=5; i++){
+    const nm = val("m"+i+"_name") || "—";
+    const nk = val("m"+i+"_nick") || "—";
+    memberRows += `<tr>
+      <td style='text-align:center; font-weight:bold; color:#1A365D;'>${i}</td>
+      <td>${esc(nm)}</td>
+      <td>${esc(nk)}</td>
+      <td style='color:#555;'>${roles[i-1]}</td>
+    </tr>`;
+  }
+
+  // Result cards
+  const rep = val("result_report")    || "(ยังไม่ได้ระบุ)";
+  const pre = val("result_present")   || "(ยังไม่ได้ระบุ)";
+  const pro = val("result_prototype") || "(ยังไม่ได้ระบุ)";
+
+  // Reflection
+  let reflectRows = "";
+  for(let i=1; i<=5; i++){
+    const v = val("reflect_"+i);
+    if(v) reflectRows += `<tr><td style='width:24px; text-align:center; color:#1A365D; font-weight:bold;'>${i}.</td><td>${esc(v)}</td></tr>`;
+  }
+  if(!reflectRows) reflectRows = `<tr><td colspan='2' style='color:#999; font-style:italic;'>(ยังไม่ได้ระบุ)</td></tr>`;
+
+  const sigL = val("sigLeader")   || "________________";
+  const sigA = val("sigAdvisor")  || "________________";
+
+  const html = `<!DOCTYPE html>
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+      xmlns:w="urn:schemas-microsoft-com:office:word"
+      xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta charset="utf-8">
+<title>THE BLUEPRINT — Science Project 1.3</title>
+<style>
+  @page{ size:A4; margin:18mm; }
+  body{ font-family:"Times New Roman", serif; font-size:11pt; color:#1a1a1a; }
+  h1{ font-size:22pt; color:#1E3A8A; text-align:center; margin:0; letter-spacing:2px; }
+  h2{ font-size:13pt; color:#1A365D; background:#E6F0FF; padding:6px 10px;
+      border-left:5px solid #1A365D; margin:18px 0 8px; }
+  h3{ font-size:11.5pt; color:#1A365D; margin:10px 0 4px; }
+  .banner{ text-align:center; background:#FF6FA5; color:#fff; padding:4px 14px;
+           font-weight:bold; border-radius:4px; margin:4px 0 10px; }
+  .meta{ text-align:center; color:#333; font-size:10pt; margin-bottom:14px; }
+  .meta b{ color:#1E3A8A; }
+  table{ border-collapse:collapse; width:100%; }
+  td,th{ border:1px solid #ccc; padding:5px 8px; vertical-align:top; font-size:10.5pt; }
+  th{ background:#1A365D; color:#fff; text-align:left; font-size:10pt; }
+  .two-col-table td{ width:50%; border:none; padding:6px 8px; }
+  .label{ font-weight:bold; color:#222; }
+  .en{ color:#666; font-style:italic; font-size:10pt; }
+  .footer{ margin-top:18px; padding-top:8px; border-top:1px dashed #999;
+           font-size:9pt; color:#777; text-align:center; }
+  .quote{ font-style:italic; color:#1A365D; margin:6px 0; padding:8px 12px;
+          background:#FFFDF3; border-left:4px solid #FCD34D; }
+  .sig{ margin-top:30px; }
+  .sig-line{ border-bottom:1.5px solid #333; height:28px; }
+  .sig-label{ font-size:10pt; text-align:center; color:#444; }
+</style>
+</head>
+<body>
+
+<h1>THE BLUEPRINT</h1>
+<div class="banner">SCIENCE PROJECT 1.3 · แผนงานวิทยาศาสตร์ 1.3</div>
+<div class="meta">
+  <b>หน่วยการเรียนรู้ 1:</b> Group-based Science Projects · โครงงานวิทยาศาสตร์กลุ่ม &nbsp;|&nbsp;
+  <b>รหัส:</b> IS1 (I20201) &nbsp;|&nbsp;
+  <b>ระดับชั้น:</b> ม.2 / Grade 8
+</div>
+<div class="meta" style="font-size:9pt; color:#777;">
+  WORLD-CLASS STANDARD SCHOOL · โรงเรียนชาละมวลวิทยานุสรณ์ · CHALERMKWANSATREE SCHOOL
+</div>
+
+<h2>1. ข้อมูลกลุ่ม — Group Information</h2>
+<table class="two-col-table">
+  <tr>
+    <td><span class="label">ชื่อกลุ่ม / Group Name:</span><br>${esc(group)}</td>
+    <td><span class="label">คติประจำใจ / Group Motto:</span><br>${esc(motto)}</td>
+  </tr>
+  <tr>
+    <td><span class="label">ห้องเรียน / Class:</span> ${esc(cls)}</td>
+    <td><span class="label">วันที่เริ่ม / Start Date:</span> ${esc(date)}</td>
+  </tr>
+</table>
+
+<h3>ชื่อสมาชิกในกลุ่ม (5 คน) — Group Members (5 students)</h3>
+<table>
+  <tr><th style="width:5%;">#</th><th style="width:45%;">ชื่อ-นามสกุล / Full Name</th>
+      <th style="width:25%;">ชื่อเล่น / Nickname</th><th style="width:25%;">บทบาท / Role</th></tr>
+  ${memberRows}
+</table>
+
+<h2>2. รายชื่อโครงงานวิทยาศาสตร์ — Science Project Title</h2>
+<table class="two-col-table">
+  <tr>
+    <td><span class="label">ชื่อโครงงาน (ไทย):</span><br>${esc(titleTh)}</td>
+    <td><span class="label">Project Title (English):</span><br>${esc(titleEn)}</td>
+  </tr>
+</table>
+
+<h2>3. เป้าหมายการเรียนรู้โครงงาน — Project Learning Objectives</h2>
+<p><span class="label">ประเภทโครงงาน / Project Type:</span> ${esc(ptype)}</p>
+<p><span class="label">เป้าหมายหลัก / Main Objective:</span><br>${esc(obj)}</p>
+<p><span class="label">สาขาวิทยาศาสตร์ / Disciplines:</span> ${disciplines.length ? esc(disciplines.join(", ")) : "(ยังไม่ได้เลือก)"}</p>
+
+<h2>★ ผลงานสุดท้ายที่กลุ่มจะนำเสนอ — The Shared Final Result</h2>
+<table>
+  <tr>
+    <th style="width:33%;">📄 รายงาน / Written Report</th>
+    <th style="width:33%;">🎨 นำเสนอ / แผ่นภาพ / Presentation</th>
+    <th style="width:33%;">⚙️ ชิ้นงาน / ต้นแบบ / Prototype</th>
+  </tr>
+  <tr>
+    <td>${esc(rep)}</td>
+    <td>${esc(pre)}</td>
+    <td>${esc(pro)}</td>
+  </tr>
+</table>
+
+<h2>4. กิจกรรมและความสนใจทางวิทยาศาสตร์ — Science Interests &amp; Activities</h2>
+<table class="two-col-table">
+  <tr>
+    <td><span class="label">กิจกรรมที่ชอบทำมากที่สุด / Activities We Enjoy Most:</span>
+        ${numList("favActivity")}</td>
+    <td><span class="label">สถานที่ที่อยากไปศึกษาดูงาน / Places to Visit:</span>
+        ${numList("place")}</td>
+  </tr>
+  <tr>
+    <td><span class="label">กิจกรรมที่ต้องการลด / Activities to Reduce:</span><br>${esc(val("reduceActivity")||"(ยังไม่ได้ระบุ)")}</td>
+    <td><span class="label">เหตุผลที่เลือกสถานที่ / Reason:</span><br>${esc(val("placeReason")||"(ยังไม่ได้ระบุ)")}</td>
+  </tr>
+</table>
+
+<h2>5. การเรียนรู้และการสื่อสารทางวิทยาศาสตร์ — Learning &amp; Science Communication</h2>
+<table class="two-col-table">
+  <tr>
+    <td><span class="label">5.1 สิ่งที่คาดว่าจะเรียนรู้ / What We Expect to Learn:</span>${numList("expect")}</td>
+    <td><span class="label">5.2 สิ่งที่จะสร้างขึ้น / What We Will Create:</span>${numList("create")}</td>
+  </tr>
+</table>
+<p><span class="label">5.3 เครื่องมือที่ใช้ / Tools Used:</span>
+   ${tools.length ? esc(tools.join(", ")) : "(ยังไม่ได้เลือก)"}
+   ${toolOth ? " · " + esc(toolOth) : ""}
+</p>
+
+<h2>6. แผนการดำเนินงานของกลุ่ม — Group Action Plan</h2>
+<table>
+  <tr>
+    <th style="width:33%;">🏫 ที่โรงเรียน / At School</th>
+    <th style="width:33%;">🏠 ที่บ้าน / At Home</th>
+    <th style="width:33%;">🏘️ ที่ชุมชน / In the Community</th>
+  </tr>
+  <tr>
+    <td>${numList("school")}</td>
+    <td>${numList("home")}</td>
+    <td>${numList("community")}</td>
+  </tr>
+</table>
+
+<h2>★ มุมสะท้อนความคิด — Reflection Corner</h2>
+<div class="quote">
+  “สิ่งที่กลุ่มคาดว่าจะเรียนรู้จากโครงงานวิทยาศาสตร์ครั้งนี้ที่ดีที่สุดคือ...”
+  <br><span class="en">“The best thing we hope to learn from this science project is...”</span>
+</div>
+${reflectRows}
+
+<table class="sig">
+  <tr style="background:transparent;">
+    <td style="border:none; width:50%; text-align:center;">
+      <div class="sig-line"></div>
+      <div class="sig-label"><span class="label">ลงชื่อหัวหน้ากลุ่ม / Group Leader</span><br>${esc(sigL)}</div>
+    </td>
+    <td style="border:none; width:50%; text-align:center;">
+      <div class="sig-line"></div>
+      <div class="sig-label"><span class="label">ลงชื่อครูที่ปรึกษา / Advisor</span><br>${esc(sigA)}</div>
+    </td>
+  </tr>
+</table>
+
+<div class="footer">
+  THE BLUEPRINT · Science Project 1.3 · Grade 8 / ม.2 · Generated ${new Date().toLocaleString("en-GB")}
+</div>
+
+</body>
+</html>`;
+
+  // Word can open HTML with these namespaces directly as .doc
+  const blob = new Blob(["\ufeff" + html], {type:"application/msword"});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  const safeGroup = (val("groupName")||"group").replace(/[^\p{L}\p{N}_-]+/gu,"_").substring(0,40);
+  a.href = url;
+  a.download = `Blueprint_Science_1.3_${safeGroup}.doc`;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  setTimeout(()=> URL.revokeObjectURL(url), 1500);
+  showToast("ดาวน์โหลดรายงาน Word แล้ว · Word report downloaded", "success", "⬇️");
+}
+
+/* ---------- Init ---------- */
+loadForm();
+// If user wants a clean reset, they can call reset + clear localStorage manually.
+</script>
+</body>
+</html>
